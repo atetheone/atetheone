@@ -1,19 +1,14 @@
 # Hi, I'm Aristide 👋
 
-Software engineer in Dakar. I spend most of my time on backend systems that move money: payment integrations, mobile money, and USSD services that let people bank from any phone, even without internet. Plus the unglamorous work of making sure a retry never charges anyone twice.
+I'm a software engineer based in Dakar, Senegal. I build backend systems for payments, mobile money, and USSD. I like the details that make those systems dependable, like making sure a retry doesn't charge anyone twice.
 
-Lately I've been having a lot of fun building AI skills: turning the repetitive parts of my work into instructions an AI assistant can follow, so I spend less time on boilerplate and more on the interesting problems. The fun part is testing what comes out until I can actually trust it.
+I also build AI-assisted development tools and write checks so engineers can verify what the tools generate before shipping it.
 
-## Tools I use
+## Selected projects
 
-- **Languages:** Python, TypeScript, JavaScript, Java
-- **Backend:** Flask, Node.js, NestJS, Express, Spring Boot
-- **Frontend:** React, Angular
-- **Data:** PostgreSQL, MySQL, Redis, MongoDB, SQLite
-- **Infra:** Docker, Kubernetes, Helm, GitHub Actions, AWS
-- **Testing:** Pytest, Vitest, Postman, K6
+- **[Xaalis](https://github.com/atetheone/my_wallet)**: An offline-first app for tracking expenses and savings in FCFA. I built it around a simple need: logging Wave and cash transactions by hand, even without internet. It uses React and SQLite in the browser.
+- **[Quizly](https://github.com/atetheone/quizly_app)**: A live classroom quiz app. Teachers host sessions, and students join with a code without creating an account. Teachers can draft questions in English or French with AI via OpenRouter. Built with Next.js and Pusher.
 
-## Side projects
+**Tools I reach for:** Python, Flask, TypeScript, Redis, Docker, and Kubernetes.
 
-- **[Xaalis](https://github.com/atetheone/my_wallet)**: an offline-first expense and savings tracker built around how money actually moves in Senegal (Wave and cash, amounts in FCFA). React PWA with SQLite in the browser. [Try it](https://my-wallet-nine-ecru.vercel.app)
-- **[Quizly](https://github.com/atetheone/quizly_app)**: a quiz app. [Try it](https://quizly-app-hazel.vercel.app)
+[Website](https://www.atetheone.me) · [LinkedIn](https://www.linkedin.com/in/atetheone)
